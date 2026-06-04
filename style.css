@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    display:flex;
+    justify-content:space-around;
+    padding:20px;
+}
+
+.box{
+    width:30%;
+    background:#f4f4f4;
+    padding:20px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .container{
+        flex-direction:column;
+    }
+
+    .box{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    h1{
+        font-size:24px;
+    }
+}
